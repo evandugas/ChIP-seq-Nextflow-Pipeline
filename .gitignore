@@ -6,3 +6,5 @@ refs/
 .nextflow*
 *.gz
 *.img
+results_full_files/
+figures/
